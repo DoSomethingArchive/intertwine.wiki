@@ -56,9 +56,16 @@ Two notes:
 
   7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" If this passage node corresponds to a message which groups receive when they are successful in a level, write `true` here. Otherwise, write `false`. This parameter is used to calculate Science Sleuth -style endgame group success/failure messages. 
 
-  8. (PRESENT IN 
+4. Populate the end game passages. Note that the old rule still holds here--all the end game passages each correspond to a message the user can receive. For the "blank_game_template (sci sleu format) game", the game will already feature endgame nodes which correspond to the Science Sleuth endgame style--receiving a message that indicates whether or not the group has won or lost, as well as receiving a message that indicates the user's rank. In order to change the endgame format to the Bully Text format, remove the last nine endgame nodes. Replace them with however many "End Game Result, Indiv Superlative (BT)" passage nodes as there are different superlatives to be awarded. 
 
+There are three types of end game passages, each corresponding to a different type of message the user can receive at the endgame, each taking different parameters: 
 
+  1. *Endgame Result, Group Success Number*: 
+ 
+  2. *Endgame Result, Indiv Ranking (SS)*: 
+
+  3. *Endgame Result, Indiv Superlative (BT)*: the passage node which corresponds to a particular superlative endgame message the user can receive in a given endgame situation. Remember when we added superlative flags to the `What individual endgame superlative result does this path produce (comma-separated)` param in end-level passage nodes? Each superlative flag name should correspond to one of these "Endgame Result, Indiv Superlative (BT)" passages, which in addition to the title of the passage, MC opt-in path, and body text, has another param: 
+    1. `What is the name of the flag which marks paths corresponding to this result message?`: here, put the name(s) of the superlative flags which correspond to the user receiving this message.
 
 
 
