@@ -6,7 +6,7 @@ Intertwine
 Intertwine is a modification of [Twine.js](https://bitbucket.org/klembot/twinejs), 
 the wonderful interactive fiction game creation tool created by Chris Klimas, Leon 
 Arnott, Daithi O Crualaoich, Ingrid Cheung, Thomas Michael Edwards, Micah Fitch, 
-Juhana Leinonen, and Ross Smith. We're greatly in their debt, and thanks. 
+Juhana Leinonen, and Ross Smith. Many thanks to all of them!
 
 ### INSTALLATION
 
@@ -38,7 +38,7 @@ When you've created a game in your browser, that game is stored in the local mem
 
 This means that in order to create an Intertwine game on one machine and edit it on another, it's important to first publish the story as an HTML file on one machine, and import that HTML file on the machine you'd like to edit it on. 
 
-![How to export (publish) an Intertwine file. ](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-30%2017.04.19_zpsib4yx1af.png)
+![How to export (publish) an Intertwine file. ](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-30%2017.04.19_zpsib4yx1af.png "How to export (publish to HTML) an Intertwine file.")
 
 
 ### IMPORTING A GAME
