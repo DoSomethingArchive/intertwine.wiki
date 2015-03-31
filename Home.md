@@ -40,11 +40,27 @@ Two notes:
 
 2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
 
-3. For each passage card, fill in a few things: 
+3. Aside from the Story Configuration passage, all the other passage cards **represent a message that is actually sent to the user.** We'll refer to these as "passage cards" or "passage nodes". Note that because of their titles, **each passage node also represents a choice made by the user.** For each passage node, fill in a few things: 
   
   1. The title of the card. This will be filled out for you already, if you're using the blank science sleuth game template. Note that the syntax, something like "L1AB", signifies "L" for level, "1" for level number, "A" for the first choice the user made in the level to arrive at that passage node, and "B" for the second choice the user made to arrive at that passage node". If passage L1A links to passage L1AB, note that the name L1AB is used in the link written in L1AB to connect them. More on links below. 
 
-  2. The Mobile Commons 
+  2. The Mobile Commons opt-in-path for that message. This can be pulled from Mobile Commons. 
+
+  3. The text of the message sent to the user, inputted in the bottom field. 
+
+  4. The link(s) to the passage node(s) the passage connects to. These links are written in this syntax: `[[text of passage link | exact name of passage to be linked to]]`. Note that the `text of passage link` parameter is arbitrary, and has no bearing on the game configuration itself--it only serves to improve the readability of the link, and is useful only to the play-through value of the Intertwine game. 
+
+  5. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "Is this an individual success path?" By default, this input field will be `false`. If this passage node represents a "success" choice for an individual player, write `true` here. This will be used to calculate what Science Sleuth -style individual player ranking endgame messages the player receives. This field should not be populated if the game has a Bully Text -style individual superlative endgame style. 
+
+  6. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "What individual endgame superlative result does this path produce? (comma-separated)" By default, this input field will be empty. If the user needs to make the choices which lead to this message in order to receive a specific superlative, write the flag (name) of that superlative in this field. This field should be populated with the name of the flag which corresponds to the specific endgame result. If this passage node corresponds to multiple superlative results, put the names of all the flags in this field, separated by commas. 
+
+This will be used to calculate what Bully Text -style individual player superlative results the player receives. This field should not be populated if the game has a Science Sleuth -style individual superlative endgame style. 
+
+  7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" 
+
+
+
+
 
 ####Setting up passages
 
