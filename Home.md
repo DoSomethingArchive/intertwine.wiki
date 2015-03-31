@@ -52,11 +52,11 @@ Two notes:
 
   5. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "Is this an individual success path?" By default, this input field will be `false`. If this passage node represents a "success" choice for an individual player, write `true` here. This will be used to calculate what Science Sleuth -style individual player ranking endgame messages the player receives. This field should not be populated if the game has a Bully Text -style individual superlative endgame style. 
 
-  6. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "What individual endgame superlative result does this path produce? (comma-separated)" By default, this input field will be empty. If the user needs to make the choices which lead to this message in order to receive a specific superlative, write the flag (name) of that superlative in this field. This field should be populated with the name of the flag which corresponds to the specific endgame result. If this passage node corresponds to multiple superlative results, put the names of all the flags in this field, separated by commas. 
+  6. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "What individual endgame superlative result does this path produce? (comma-separated)" By default, this input field will be empty. If the user needs to make the choices which lead to this message in order to receive a specific superlative, write the flag (name) of that superlative in this field. This field should be populated with the name of the flag which corresponds to the specific endgame result. If this passage node corresponds to multiple superlative results, put the names of all the flags in this field, separated by commas. This will be used to calculate what Bully Text -style individual player superlative results the player receives. This field should not be populated if the game has a Science Sleuth -style individual superlative endgame style. 
 
-This will be used to calculate what Bully Text -style individual player superlative results the player receives. This field should not be populated if the game has a Science Sleuth -style individual superlative endgame style. 
+  7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" If this passage node corresponds to a message which groups receive when they are successful in a level, write `true` here. Otherwise, write `false`. This parameter is used to calculate Science Sleuth -style endgame group success/failure messages. 
 
-  7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" 
+  8. (PRESENT IN 
 
 
 
