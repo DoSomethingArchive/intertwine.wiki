@@ -94,6 +94,7 @@ Click the `Play` button in the bottom right hand corner, or from the home screen
 After we've created a game in Intertwine, we still need to create the JSON config file and upload it to the ds-mdata-responder. 
 
 1. **Export to SMS**--once we've completed the game, we first need to export the game to JSON. Within the game edit view, click the button in the bottom left-hand corner, next to the home icon. Then click `Export for SMS`.
+
 ![How to export an Intertwine file's JSON config file.](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-31%2014.39.18_zpso2dxqs3k.png)
 
 2. This opens a new browser window. Copy this JSON file. 
