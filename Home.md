@@ -31,6 +31,26 @@ testing, run `grunt server`, which will spin up a basic web server on port
 8000.
 
 ### CREATING A GAME
+1. In order to create a game, click on `blank_game_template (sci sleu format)` on the home screen. 
+Two notes: 
+
+* The game has the science sleuth endgame format, where a user receives 2 endgame messages--first, a message based on whether or not the group has solved the mystery (founded on an aggregate of all player choices) and second, a message based on what rank the individual has earned within the group (comparing the individual's number of correct choices to those of other players.) 
+
+* The game is a blank template. When you open up the game, you'll notice that most of the passages are yellow--this is to signify that an opt-in-path hasn't been entered for that passage yet. 
+
+2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
+
+3. 
+
+####Setting up passages
+
+
+The last character in each passage’s “name” or “key” is the response the user provides in order to get to that passage. For instance, a user texts “B” at “L10” in order to get to a passage named "L1B", and texts "A" at "L1B" to arrive at "L1BA". Hence, it's important to make sure that one passage's written links correspond to the name of the passage you want to link it to. (It'll be obvious, though, if a passage isn't connected to anything--there won't be a line coming from it or going to it.) 
+
+2. So 
+
+
+
 
 ### SAVING A GAME
 
@@ -47,7 +67,4 @@ On the home page, click *Import From File* button the the right side of the scre
 
 ### PLAYING THROUGH A GAME
 
-##Setting up passages
-1. The last character in each passage’s “name” or “key” is the response the user provides in order to get to that passage. For instance, a user texts “B” at “L10” in order to get to a passage named "L1B", and texts "A" at "L1B" to arrive at "L1BA". 
-
-##Exporting
+####Exporting
