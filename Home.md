@@ -34,9 +34,9 @@ testing, run `grunt server`, which will spin up a basic web server on port
 1. In order to create a game, click on `blank_game_template (sci sleu format)` on the home screen. 
 Two notes: 
 
-* The game has the science sleuth endgame format, where a user receives 2 endgame messages--first, a message based on whether or not the group has solved the mystery (founded on an aggregate of all player choices) and second, a message based on what rank the individual has earned within the group (comparing the individual's number of correct choices to those of other players.) 
+  * The game has the science sleuth endgame format, where a user receives 2 endgame messages--first, a message based on whether or not the group has solved the mystery (founded on an aggregate of all player choices) and second, a message based on what rank the individual has earned within the group (comparing the individual's number of correct choices to those of other players.) 
 
-* The game is a blank template. When you open up the game, you'll notice that most of the passages are yellow--this is to signify that an opt-in-path hasn't been entered for that passage yet. 
+  * The game is a blank template. When you open up the game, you'll notice that most of the passages are yellow--this is to signify that an opt-in-path hasn't been entered for that passage yet. 
 
 2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
 
