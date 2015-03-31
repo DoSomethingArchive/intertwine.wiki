@@ -40,7 +40,11 @@ Two notes:
 
 2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
 
-3. 
+3. For each passage card, fill in a few things: 
+  
+  1. The title of the card. This will be filled out for you already, if you're using the blank science sleuth game template. Note that the syntax, something like "L1AB", signifies "L" for level, "1" for level number, "A" for the first choice the user made in the level to arrive at that passage node, and "B" for the second choice the user made to arrive at that passage node". If passage L1A links to passage L1AB, note that the name L1AB is used in the link written in L1AB to connect them. More on links below. 
+
+  2. The Mobile Commons 
 
 ####Setting up passages
 
