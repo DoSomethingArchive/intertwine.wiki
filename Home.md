@@ -32,11 +32,13 @@ testing, run `grunt server`, which will spin up a basic web server on port
 
 ### CREATING A GAME
 1. In order to create a game, click on `blank_game_template (sci sleu format)` on the home screen. 
-Two notes: 
+A few notes: 
 
   * The game has the science sleuth endgame format, where a user receives 2 endgame messages--first, a message based on whether or not the group has solved the mystery (founded on an aggregate of all player choices) and second, a message based on what rank the individual has earned within the group (comparing the individual's number of correct choices to those of other players.) 
 
   * The game is a blank template. When you open up the game, you'll notice that most of the passages are yellow--this is to signify that an opt-in-path hasn't been entered for that passage yet. 
+
+  * Add new nodes by clicking the bottom-right-hand-corner `Add Node` button. 
 
 2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
 
@@ -86,5 +88,8 @@ On the home page, click *Import From File* button the the right side of the scre
 ![How to import an Intertwine file.](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-31%2010.22.12_zpsosukiepi.png)
 
 ### PLAYING THROUGH A GAME
+Click the `Play` button in the bottom right hand corner, or from the home screen, click the triangular play button under the story you'd like to play. Click through the story's links to see the progression of messages the user would receive. 
 
-####Exporting
+### EXPORTING TO OUR RESPONDER
+After we've created a game in Intertwine, we still need to create the JSON config file and upload it to the ds-mdata-responder. 
+1. **Export to JSON**--
