@@ -92,4 +92,5 @@ Click the `Play` button in the bottom right hand corner, or from the home screen
 
 ### EXPORTING TO OUR RESPONDER
 After we've created a game in Intertwine, we still need to create the JSON config file and upload it to the ds-mdata-responder. 
+
 1. **Export to JSON**--
