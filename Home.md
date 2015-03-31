@@ -36,14 +36,14 @@ testing, run `grunt server`, which will spin up a basic web server on port
 
 When you've created a game in your browser, that game is stored in the local memory of your personal machine, **NOT** in cloud storage accessible across machines or browsers. 
 
-This means that in order to create an Intertwine game on one machine and edit it on another, it's important to first publish the story as an HTML file on one machine, and import that HTML file on the machine you'd like to edit it on. 
+This means that in order to create an Intertwine game on one machine and edit it on another, it's important to first publish the story as an HTML file on one machine, save it, and import that HTML file on the machine you'd like to edit it on. 
 
 ![How to export (publish) an Intertwine file. ](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-30%2017.04.19_zpsib4yx1af.png "How to export (publish to HTML) an Intertwine file.")
 
-
 ### IMPORTING A GAME
+On the home page, click *Import From File* button the the right side of the screen. Choose an HTML intertwine file--for instance, one that you just exported and saved to your machine, and then import it. 
 
-
+![How to import an Intertwine file.](http://i34.photobucket.com/albums/d147/Tong_Xiang/Screenshot%202015-03-31%2010.22.12_zpsosukiepi.png)
 
 ### PLAYING THROUGH A GAME
 
