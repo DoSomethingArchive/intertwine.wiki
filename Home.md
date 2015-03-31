@@ -40,7 +40,9 @@ Two notes:
 
 2. Use the game campaign you've created in Mobile Commons to populate the **Story Configuration** passage card at the top of the page.
 
-3. Aside from the Story Configuration passage, all the other passage cards **represent a message that is actually sent to the user.** We'll refer to these as "passage cards" or "passage nodes". Note that because of their titles, **each passage node also represents a choice made by the user.** For each passage node, fill in a few things: 
+3. Aside from the Story Configuration passage, all the other passage cards **represent a message that is actually sent to the user.** We'll refer to these as "passage cards" or "passage nodes". Note that because of their titles, **each passage node also represents a choice made by the user.** So the last character in each passage’s “name” or “key” is the response the user provides in order to get to that passage. For instance, a user texts “B” at “L10” in order to get to a passage named "L1B", and texts "A" at "L1B" to arrive at "L1BA". Hence, it's important to make sure that one passage's written links correspond to the name of the passage you want to link it to. (It'll be obvious, though, if a passage isn't connected to anything--there won't be a line coming from it or going to it.) 
+
+4. For each passage node, fill in a few things: 
   
   1. The title of the card. This will be filled out for you already, if you're using the blank science sleuth game template. Note that the syntax, something like "L1AB", signifies "L" for level, "1" for level number, "A" for the first choice the user made in the level to arrive at that passage node, and "B" for the second choice the user made to arrive at that passage node". If passage L1A links to passage L1AB, note that the name L1AB is used in the link written in L1AB to connect them. More on links below. 
 
@@ -56,28 +58,19 @@ Two notes:
 
   7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" If this passage node corresponds to a message which groups receive when they are successful in a level, write `true` here. Otherwise, write `false`. This parameter is used to calculate Science Sleuth -style endgame group success/failure messages. 
 
-4. Populate the end game passages. Note that the old rule still holds here--all the end game passages each correspond to a message the user can receive. For the "blank_game_template (sci sleu format) game", the game will already feature endgame nodes which correspond to the Science Sleuth endgame style--receiving a message that indicates whether or not the group has won or lost, as well as receiving a message that indicates the user's rank. In order to change the endgame format to the Bully Text format, remove the last nine endgame nodes. Replace them with however many "End Game Result, Indiv Superlative (BT)" passage nodes as there are different superlatives to be awarded. 
+5. Populate the end game passages. Note that the old rule still holds here--all the end game passages each correspond to a message the user can receive. For the "blank_game_template (sci sleu format) game", the game will already feature endgame nodes which correspond to the Science Sleuth endgame style--receiving a message that indicates whether or not the group has won or lost, as well as receiving a message that indicates the user's rank. In order to change the endgame format to the Bully Text format, remove the last nine endgame nodes. Replace them with however many "End Game Result, Indiv Superlative (BT)" passage nodes as there are different superlatives to be awarded. 
 
-There are three types of end game passages, each corresponding to a different type of message the user can receive at the endgame, each taking different parameters: 
+6. There are three types of end game passages, each corresponding to a different type of message the user can receive at the endgame, each taking different parameters: 
 
-  1. *Endgame Result, Group Success Number*: 
+  1. **Endgame Result, Group Success Number**: the passage node which corresponds to a particular endgame group success number result, specific to the Science Sleuth format. In other words, based on the number of level successes the group achieves, they receive one of these messages. Hence, in addition to the usual passage params, we have some new fields, which are pretty self-explanatory: 
+    1. `What's the MINIMUM number of levels the players must have successfully passed in order for them to receive this message?` Enter an integer. 
+    2. `What's the MAXIMUM number of levels the players must have successfully passed in order for them to receive this message?` Enter an integer. 
  
-  2. *Endgame Result, Indiv Ranking (SS)*: 
+  2. **Endgame Result, Indiv Ranking (SS)**: the passage node which corresponds to a particular endgame group individual ranking result, specific to the Science Sleuth format. Based on how well the individual performs in the game (the number of individual success levels she passes, indicated by the `Is this an individual success path?` param in group end level passage nodes), she receives one of these endgame result messages at the end of the game. In addition to usual passage params, we have new fields, which are also self-explanatory: 
+    1. `How must the user be ranked relative to her peer players in order to receive this result message?` Enter an integer: `1, 2, 3, 4`, or `1-tied` (for tied for first) or `2-tied` (for tied for second.) 
 
-  3. *Endgame Result, Indiv Superlative (BT)*: the passage node which corresponds to a particular superlative endgame message the user can receive in a given endgame situation. Remember when we added superlative flags to the `What individual endgame superlative result does this path produce (comma-separated)` param in end-level passage nodes? Each superlative flag name should correspond to one of these "Endgame Result, Indiv Superlative (BT)" passages, which in addition to the title of the passage, MC opt-in path, and body text, has another param: 
+  3. **Endgame Result, Indiv Superlative (BT)**: the passage node which corresponds to a particular superlative endgame message the user can receive in a given endgame situation, specific to the Bully-Text format. Remember when we added superlative flags to the `What individual endgame superlative result does this path produce (comma-separated)` param in end-level passage nodes? Each superlative flag name should correspond to one of these "Endgame Result, Indiv Superlative (BT)" passages, which in addition to the title of the passage, MC opt-in path, and body text, has another param: 
     1. `What is the name of the flag which marks paths corresponding to this result message?`: here, put the name(s) of the superlative flags which correspond to the user receiving this message.
-
-
-
-####Setting up passages
-
-
-The last character in each passage’s “name” or “key” is the response the user provides in order to get to that passage. For instance, a user texts “B” at “L10” in order to get to a passage named "L1B", and texts "A" at "L1B" to arrive at "L1BA". Hence, it's important to make sure that one passage's written links correspond to the name of the passage you want to link it to. (It'll be obvious, though, if a passage isn't connected to anything--there won't be a line coming from it or going to it.) 
-
-2. So 
-
-
-
 
 ### SAVING A GAME
 
