@@ -99,5 +99,5 @@ After we've created a game in Intertwine, we still need to create the JSON confi
 
 2. This opens a new browser window. Copy this JSON file. 
 
-3. Within the mdata-responder-deployment's config database (currently kept with [compose.io](compose.io), create a new document within the competitive_stories collection. Paste this JSON file into this new document. You're done!
+3. Within the mdata-responder-deployment's config database (currently kept with [compose.io](https://www.compose.io/), create a new document within the competitive_stories collection. Paste this JSON file into this new document. You're done!
  
