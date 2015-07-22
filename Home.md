@@ -58,15 +58,15 @@ A few notes:
 
   6. (PRESENT IN INDIVIDUAL END-LEVEL PASSAGES) "What individual endgame superlative result does this path produce? (comma-separated)" By default, this input field will be empty. If the user needs to make the choices which lead to this message in order to receive a specific superlative, write the flag (name) of that superlative in this field. This field should be populated with the name of the flag which corresponds to the specific endgame result. If this passage node corresponds to multiple superlative results, put the names of all the flags in this field, separated by commas. This will be used to calculate what Bully Text -style individual player superlative results the player receives. This field should not be populated if the game has a Science Sleuth -style individual superlative endgame style. 
 
-*NOTE:* In order for the `END-LEVELX-GROUP` messages to be configured properly, we need to make sure that the proper Twine links are included in the individual end-level Twine passage. *The end-level individual failure messages must have Twine links to the proper group end-level failure messages, and the individual success messages must have Twine links to the group success messages.* 
+> **NOTE:** In order for the `END-LEVELX-GROUP` messages to be configured properly, we need to make sure that the proper Twine links are included in the individual end-level Twine passage. **The end-level individual failure messages must have Twine links to the proper group end-level failure messages, and the individual success messages must have Twine links to the group success messages.** 
 
-For instance, if the passage `L4AA` is an individual success path, it must include the following link: 
+> For instance, if the passage `L4AA` is an individual success path, it must include the following link: 
 
-[[group success|END-LEVEL4-GROUP-SUCCESS]]. 
+> `[[group success|END-LEVEL4-GROUP-SUCCESS]]`. 
 
-If it’s an individual failure path, it must include the following link: 
+> If it’s an individual failure path, it must include the following link: 
 
-[[group failure|END-LEVEL4-GROUP-FAILURE]]. 
+> `[[group failure|END-LEVEL4-GROUP-FAILURE]]`. 
 
   7. (PRESENT IN GROUP END-LEVEL PASSAGES) "Is this a group success path?" If this passage node corresponds to a message which groups receive when they are successful in a level, write `true` here. Otherwise, write `false`. This parameter is used to calculate Science Sleuth -style endgame group success/failure messages. 
 
